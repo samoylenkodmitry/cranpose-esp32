@@ -17,7 +17,7 @@ to WebAssembly.
 
    ```sh
    cargo install --locked espup ldproxy espflash
-   espup install --name esp-1.98.1 --toolchain-version 1.98.1.0 --targets esp32,esp32s3 --std
+   espup install --name esp-1.100.0 --toolchain-version 1.100.0.0 --targets esp32,esp32s3 --std
    . ~/export-esp.sh
    ```
 
