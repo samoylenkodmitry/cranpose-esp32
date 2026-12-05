@@ -20,10 +20,10 @@ es3c35p = []
 e32r35t = []
 
 [dependencies]
-cranpose = { git = "https://github.com/samoylenkodmitry/Cranpose", rev = "ffe3df24116003da77973329cf90680ae431c906", default-features = false, features = ["framebuffer"] }
-cranpose-animation = { git = "https://github.com/samoylenkodmitry/Cranpose", rev = "ffe3df24116003da77973329cf90680ae431c906" }
-cranpose-core = { git = "https://github.com/samoylenkodmitry/Cranpose", rev = "ffe3df24116003da77973329cf90680ae431c906" }
-cranpose-platform-esp-idf = { git = "https://github.com/samoylenkodmitry/Cranpose", rev = "ffe3df24116003da77973329cf90680ae431c906" }
+cranpose = { git = "https://github.com/samoylenkodmitry/Cranpose", rev = "6de2d8aee624a547392785fe243e62b41ae9f945", default-features = false, features = ["framebuffer"] }
+cranpose-animation = { git = "https://github.com/samoylenkodmitry/Cranpose", rev = "6de2d8aee624a547392785fe243e62b41ae9f945" }
+cranpose-core = { git = "https://github.com/samoylenkodmitry/Cranpose", rev = "6de2d8aee624a547392785fe243e62b41ae9f945" }
+cranpose-platform-esp-idf = { git = "https://github.com/samoylenkodmitry/Cranpose", rev = "6de2d8aee624a547392785fe243e62b41ae9f945" }
 esp-idf-svc = "0.53"
 log = "0.4"
 
