@@ -29,10 +29,13 @@ def main():
     elf = firmware / "target/xtensa-esp32s3-espidf/release/cranpose-esp32-demo"
     out.mkdir(parents=True, exist_ok=True)
     flash = out / "flash.bin"
+    bootloader = elf.parent / "build" / "bootloader.bin"
+    if not bootloader.exists():
+        bootloader = elf.parent / "bootloader.bin"
     subprocess.run(
         [
             "espflash", "save-image", "--chip", "esp32s3", "--merge", "--flash-size", "8mb",
-            "--bootloader", str(elf.parent / "bootloader.bin"),
+            "--bootloader", str(bootloader),
             "--partition-table", str(firmware / "partitions.csv"),
             str(elf), str(flash),
         ],
