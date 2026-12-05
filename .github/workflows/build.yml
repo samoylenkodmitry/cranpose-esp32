@@ -63,8 +63,8 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         with:
           buildtargets: esp32s3
-          version: 1.98.1.0
-          name: esp-1.98.1
+          version: 1.100.0.0
+          name: esp-1.100.0
           ldproxy: true
           override: false
 

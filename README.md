@@ -17,7 +17,7 @@ to WebAssembly.
 
    ```sh
    cargo install --locked espup ldproxy espflash
-   espup install --name esp-1.98.1 --toolchain-version 1.98.1.0 --targets esp32,esp32s3 --std
+   espup install --name esp-1.100.0 --toolchain-version 1.100.0.0 --targets esp32,esp32s3 --std
    . ~/export-esp.sh
    ```
 
@@ -26,8 +26,8 @@ to WebAssembly.
 
    | Board | Build | Flash and show the log |
    | --- | --- | --- |
-   | Hosyond ES3C35P (ESP32-S3) | `ESP_IDF_SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.es3c35p" cargo build --release --features es3c35p` | `espflash flash --monitor --flash-mode dio --flash-freq 80mhz --bootloader target/xtensa-esp32s3-espidf/release/bootloader.bin --partition-table partitions.csv target/xtensa-esp32s3-espidf/release/cranpose-esp32-demo` |
-   | LCDWiki E32R35T, the 3.5-inch ESP32-32E (ESP32) | `ESP_IDF_SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.e32r35t" MCU=esp32 cargo build --release --target xtensa-esp32-espidf --features e32r35t` | `espflash flash --monitor --flash-mode dio --flash-freq 80mhz --bootloader target/xtensa-esp32-espidf/release/bootloader.bin --partition-table partitions_4mb.csv target/xtensa-esp32-espidf/release/cranpose-esp32-demo` |
+   | Hosyond ES3C35P (ESP32-S3) | `ESP_IDF_SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.es3c35p" cargo build --release --features es3c35p` | `espflash flash --monitor --flash-mode dio --flash-freq 80mhz --bootloader target/xtensa-esp32s3-espidf/release/build/bootloader.bin --partition-table partitions.csv target/xtensa-esp32s3-espidf/release/cranpose-esp32-demo` |
+   | LCDWiki E32R35T, the 3.5-inch ESP32-32E (ESP32) | `ESP_IDF_SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.e32r35t" MCU=esp32 cargo build --release --target xtensa-esp32-espidf --features e32r35t` | `espflash flash --monitor --flash-mode dio --flash-freq 80mhz --bootloader target/xtensa-esp32-espidf/release/build/bootloader.bin --partition-table partitions_4mb.csv target/xtensa-esp32-espidf/release/cranpose-esp32-demo` |
    | QEMU's virtual panel (ESP32-S3) | `cargo build --release` | see [The emulator page](#the-emulator-page) |
 
    Flash the bootloader that the build made: it turns the flash's quad
